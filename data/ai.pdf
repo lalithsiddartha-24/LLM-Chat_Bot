@@ -1,0 +1,208 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 6 0 R >>
+endobj
+5 0 obj
+<< /Length 3161 >>
+stream
+BT
+/F2 16 Tf
+50 750 Td
+(Artificial Intelligence: A Helpful Technology) Tj
+/F1 10 Tf
+0 -26 Td
+0 -14 Td
+(Artificial intelligence, usually called AI, is the science and) Tj
+0 -14 Td
+(engineering of building computer systems that can carry out tasks) Tj
+0 -14 Td
+(commonly associated with human thinking. These tasks include) Tj
+0 -14 Td
+(understanding language, recognizing objects in pictures, finding) Tj
+0 -14 Td
+(patterns in information, making recommendations, and helping people) Tj
+0 -14 Td
+(solve problems. AI is not a single machine or program. It is a broad) Tj
+0 -14 Td
+(collection of methods and technologies, each designed for particular) Tj
+0 -14 Td
+(kinds of work.) Tj
+0 -14 Td
+0 -14 Td
+(How AI learns) Tj
+0 -14 Td
+0 -14 Td
+(Many modern AI systems are developed using machine learning. Instead) Tj
+0 -14 Td
+(of writing a separate rule for every possible situation, developers) Tj
+0 -14 Td
+(provide examples and a learning method. The system analyzes those) Tj
+0 -14 Td
+(examples and adjusts its internal settings to recognize patterns. For) Tj
+0 -14 Td
+(instance, an image system can learn to distinguish cats from other) Tj
+0 -14 Td
+(animals by studying many labeled pictures. When it sees a new image,) Tj
+0 -14 Td
+(it uses the patterns it learned to estimate what the image contains.) Tj
+0 -14 Td
+0 -14 Td
+(Some systems use neural networks, computing structures loosely) Tj
+0 -14 Td
+(inspired by connections in the human brain. Large neural networks can) Tj
+0 -14 Td
+(process language, images, sound, and other kinds of data. Generative) Tj
+0 -14 Td
+(AI uses these patterns to create new material, such as a draft of) Tj
+0 -14 Td
+(text, a computer-generated picture, a summary, or a suggested piece of) Tj
+0 -14 Td
+(code. The result is produced from learned relationships in data; it is) Tj
+0 -14 Td
+(not necessarily a record of facts or a sign that the system) Tj
+0 -14 Td
+(understands the world as a person does.) Tj
+0 -14 Td
+0 -14 Td
+(AI in everyday life) Tj
+0 -14 Td
+0 -14 Td
+(People encounter AI in many ordinary settings. Navigation apps) Tj
+0 -14 Td
+(estimate travel times and suggest routes. Online stores and streaming) Tj
+0 -14 Td
+(services recommend items based on past activity. Email programs filter) Tj
+0 -14 Td
+(unwanted messages, and phones can use speech recognition to turn) Tj
+0 -14 Td
+(spoken words into text. In hospitals and research laboratories,) Tj
+0 -14 Td
+(specialized systems can help professionals examine information and) Tj
+0 -14 Td
+(identify patterns worth investigating.) Tj
+0 -14 Td
+0 -14 Td
+(AI can also support learning and creative work. A student might use it) Tj
+0 -14 Td
+(to get a first explanation of an unfamiliar topic, while a writer) Tj
+0 -14 Td
+(might ask for an outline or suggestions for improving a draft. A) Tj
+0 -14 Td
+(programmer can use an AI assistant to explore an unfamiliar) Tj
+0 -14 Td
+(programming concept. In each case, the person remains responsible for) Tj
+0 -14 Td
+(deciding whether the output is useful, accurate, and appropriate.) Tj
+0 -14 Td
+0 -14 Td
+(Benefits and limitations) Tj
+0 -14 Td
+0 -14 Td
+(AI can process large collections of information quickly, perform) Tj
+0 -14 Td
+ET
+endstream
+endobj
+6 0 obj
+<< /Length 2204 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+(repetitive tasks, and make some services easier to use. It may help) Tj
+0 -14 Td
+(people explore options, summarize lengthy material, or notice patterns) Tj
+0 -14 Td
+(that would otherwise take a long time to find. These strengths can) Tj
+0 -14 Td
+(save time and help experts focus on decisions that require human) Tj
+0 -14 Td
+(judgment.) Tj
+0 -14 Td
+0 -14 Td
+(However, AI has important limitations. A system can give an incorrect) Tj
+0 -14 Td
+(answer in a confident tone, misunderstand a question, or fail when it) Tj
+0 -14 Td
+(encounters a situation unlike the examples it learned from. Its output) Tj
+0 -14 Td
+(can reflect gaps or unfair patterns in its training information. It) Tj
+0 -14 Td
+(may also produce material that sounds plausible without being) Tj
+0 -14 Td
+(supported by reliable evidence. For these reasons, important facts) Tj
+0 -14 Td
+(should be checked against trustworthy sources, and high-impact) Tj
+0 -14 Td
+(decisions should not be left to an automated system without suitable) Tj
+0 -14 Td
+(human oversight.) Tj
+0 -14 Td
+0 -14 Td
+(Responsible use) Tj
+0 -14 Td
+0 -14 Td
+(Using AI responsibly means thinking carefully about accuracy,) Tj
+0 -14 Td
+(fairness, privacy, and accountability. People should avoid entering) Tj
+0 -14 Td
+(confidential or personal information into a service unless they) Tj
+0 -14 Td
+(understand how it will be handled. Organizations should test systems) Tj
+0 -14 Td
+(for errors and unequal effects, explain where AI is being used, and) Tj
+0 -14 Td
+(provide ways for people to question consequential decisions.) Tj
+0 -14 Td
+(Developers should consider safety and accessibility throughout the) Tj
+0 -14 Td
+(design process, rather than treating them as afterthoughts.) Tj
+0 -14 Td
+0 -14 Td
+(AI is best understood as a tool made and operated by people. It can) Tj
+0 -14 Td
+(extend human capabilities, but it does not replace the need for) Tj
+0 -14 Td
+(experience, empathy, creativity, or responsibility. When people) Tj
+0 -14 Td
+(understand both what AI can do and where it can fail, they can use it) Tj
+0 -14 Td
+(more thoughtfully and make better decisions about which tasks) Tj
+0 -14 Td
+(shouldóand should notóbe automated.) Tj
+0 -14 Td
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000263 00000 n 
+0000000399 00000 n 
+0000003612 00000 n 
+0000005868 00000 n 
+0000005965 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6067
+%%EOF

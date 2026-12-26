@@ -7,8 +7,9 @@ def text_splitter(text,chunk_size,chunk_overlap):
     while start<len(text):
         end  = start + chunk_size
         chunk = text[start:end]
+        chunks.append(chunk)
         if end >=len(text):
             break
-        chunks.append(chunk)
-        start+= chunk_size -chunk_overlap
+       
+        start = end - chunk_overlap
     return chunks

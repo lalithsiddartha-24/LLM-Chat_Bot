@@ -24,9 +24,4 @@ results = collection.query(query_embeddings=[query_embedding], n_results=3, incl
 document = results["documents"][0]
 distance = results["distances"][0]
 metadata = results["metadatas"][0]
-print(f"Query: {query}")
-print(f"Top 3 results:")
-for i in range(len(document)):
-    print(f"{i+1}. Document: {document[i]}")
-    print(f"   Metadata: {metadata[i]}")
-    print(f"   Distance: {distance[i]}\n")
+
