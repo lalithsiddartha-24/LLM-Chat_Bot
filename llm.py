@@ -1,11 +1,13 @@
 import os
 
+from dotenv import load_dotenv
 from groq import Groq
 
 from config import MODEL
 from tools import TOOLS, run_tool
 
-client = Groq(api_key=os.environ.get("GROQ_API_KEY"))
+# Load .env explicitly; shell-provided variables remain authoritative by default.
+load_dotenv()
 
 
 def get_reply(messages):
@@ -13,6 +15,13 @@ def get_reply(messages):
 
     New messages (tool calls, tool results, reply) are added to `messages`.
     """
+    api_key = os.environ.get("GROQ_API_KEY")
+    if not api_key:
+        raise RuntimeError(
+            "GROQ_API_KEY is not set. Configure it in the environment before sending a message."
+        )
+
+    client = Groq(api_key=api_key)
     while True:
         response = client.chat.completions.create(
             model=MODEL,

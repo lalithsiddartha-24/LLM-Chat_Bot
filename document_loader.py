@@ -1,18 +1,35 @@
+from pathlib import Path
+
 from pypdf import PdfReader
-import os
+
 
 def load_pdf(file_path):
+    path = Path(file_path)
+    if path.suffix.lower() != ".pdf":
+        raise ValueError(f"Not a PDF file: {path}")
+
     documents = []
-    if file_path.endswith(".pdf"):
-        reader = PdfReader(file_path)
-        for page_number,page in enumerate(reader.pages,start =1):
-            documents.append({"page_number": page_number, "text": page.extract_text(), "file_path": file_path})
-        return documents
+    reader = PdfReader(path)
+    for page_number, page in enumerate(reader.pages, start=1):
+        documents.append({
+            "page_number": page_number,
+            "text": page.extract_text() or "",
+            "file_path": str(path),
+        })
+    return documents
+
+
 def load_pdfs_from_directory(directory_path):
+    directory = Path(directory_path)
+    if not directory.exists():
+        raise FileNotFoundError(f"PDF directory does not exist: {directory}")
+    if not directory.is_dir():
+        raise NotADirectoryError(f"Not a directory: {directory}")
+
     pdf_documents = []
-    for filename in os.listdir(directory_path):
-        if filename.endswith(".pdf"):
-            file_path  = os.path.join(directory_path, filename)
-            pdf_documents.extend(load_pdf(file_path))
+    for path in sorted(directory.iterdir()):
+        if path.is_file() and path.suffix.lower() == ".pdf":
+            pdf_documents.extend(load_pdf(path))
+
     return pdf_documents
 

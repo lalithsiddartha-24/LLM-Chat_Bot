@@ -130,25 +130,36 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install the dependency
+### 3. Install dependencies
 
 ```bash
-python -m pip install groq
+python -m pip install -r requirements.txt
 ```
 
 ### 4. Configure your Groq API key
 
-Create a key at [Groq Console](https://console.groq.com/keys). Set it in your terminal before starting the chatbot:
+Create a key at [Groq Console](https://console.groq.com/keys), then create a `.env` file in the project root:
 
 ```bash
-export GROQ_API_KEY="your_api_key_here"
+GROQ_API_KEY=your_api_key_here
 ```
 
-For Windows PowerShell instead, use `$env:GROQ_API_KEY = "your_api_key_here"`.
+The application loads `.env` with `python-dotenv`. A `GROQ_API_KEY` already set in the process environment takes precedence.
 
-Do not commit API keys, private notes or virtual environments to GitHub. The current application reads the key directly from the environment; a `.env` file alone is not sufficient.
+Do not commit API keys, private notes or virtual environments to GitHub. The repository ignores `.env`.
 
-### 5. Run the chatbot
+### 5. Index documents and run the RAG app
+
+Place PDF files in the `data` directory, then run:
+
+```bash
+python rag_pipeline.py
+streamlit run app.py
+```
+
+The first command indexes the PDFs, saves chunks in `chroma_db`, and asks one sample question through Groq. Run it again after changing the PDFs.
+
+### 6. Run the terminal chatbot
 
 ```bash
 python chatbot.py
